@@ -78,5 +78,5 @@ Full-stack e-commerce platform featuring authentication, payments, order managem
 ## Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Y4shu&theme=gruvbox" />
+  <img src="![Activity Graph](https://activity-graph-rust-pi.vercel.app/graph?username=Y4shu&theme=gruvbox)" />
 </p>
