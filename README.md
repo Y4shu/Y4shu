@@ -10,7 +10,7 @@
 
 ## About
 
-I'm an Electrical and Electronics Engineering undergraduate at **ABV-IIITM Gwalior**, interested in RTL design and verification, GPU architecture, and hardware acceleration.
+I'm an Electrical and Electronics Engineering undergraduate at **ABV-IIITM Gwalior**, interested in DFT (Desing for Test), Design and verification, GPU architecture, and FPGA Implementation.
 
 I enjoy working out how the solution (of a problem ofc) becomes a hardware implementation, from arithmetic and pipelining to memory access and verifying it. I also build software projects when something catches my interest (only then).
 
@@ -21,10 +21,11 @@ Currently working on an **FPGA delay-and-sum beamformer for plane-wave ultrasoun
 ### C-DAC, Bengaluru
 **Research and Development Intern, Hardware Datapath Team** · May 2026 – Nov 2026
 
-- Developed modular RTL for descriptor decoding and 2D tile address generation for Tensor Core SoCs, including row planning, sector generation, swizzling, and ready/valid flow control.
-- Implemented pipelined shift-add address calculations with zero DSP utilization in the routed design.
-- Achieved **+2.363 ns post-route WNS under a 200 MHz clock constraint** using Vivado 2024.1.
-- Studied GPU and Tensor Core architectures, execution models, and mixed-precision datapaths.
+- Developed a **2D Matrix Memory Accelerator Unit (MMAU)** in SystemVerilog, integrating descriptor decoding, an 18-stage shift-add arithmetic pipeline, tile address generation, Row Planner, Sector Engine, and request formatting.
+- Implemented **32-bank** shared-memory addressing, swizzling, and byte-enable generation for FP8/FP16/FP32 transfers, with ready/valid flow control, backpressure handling, request tagging, and completion tracking.
+- Verified the integrated MMAU through 12 passing XSim test suites covering address generation, memory requests, backpressure, error handling, and functional correctness.
+- Completed out-of-context implementation targeting AMD Alveo U55C using Vivado 2024.1, achieving **+0.759 ns** post-route WNS at a 200 MHz clock constraint with 2,129 LUTs, 3,811 flip-flops, and zero DSP blocks.
+- Researched NVIDIA Hopper Tensor Core and AMD CDNA Matrix Core architectures, covering MMA/MFMA instructions, execution models, matrix tiling, GPU memory hierarchies, and mixed-precision datapaths; presented findings to the team.
 
 ### AIonSi
 **RTL Design Intern** · Jul 2025 – Sep 2025
@@ -38,12 +39,13 @@ Currently working on an **FPGA delay-and-sum beamformer for plane-wave ultrasoun
 | --- | --- |
 | HDL and programming | Verilog, SystemVerilog, C/C++, Python |
 | Digital design | RTL design, FPGA implementation, pipelined datapaths, fixed-point arithmetic, ready/valid interfaces |
-| Verification | RTL simulation, Python reference models, waveform debugging |
-| Architecture interests | GPU architecture, Tensor Core datapaths, SoC design, hardware acceleration |
-| FPGA and EDA | Vivado, QuestaSim, Cadence Virtuoso, Silvaco TCAD, Logisim |
+| Verification | SystemVerilog Assertions (SVA), RTL simulation, reference-model verification |
+| Architecture | SoC design, GPU execution models, Tensor/Matrix Core architectures, memory hierarchies, mixed-precision arithmetic |
+| FPGA and EDA | Vivado, XSim, QuestaSim, static timing analysis, Cadence Virtuoso, Silvaco TCAD, Logisim |
 | Signal processing | MATLAB, Simulink |
 | Hardware platforms | PYNQ-Z2, Basys3, STM32 Nucleo-L476RG, Raspberry Pi 5 |
 | Development | Git, GitHub |
+| Currently exploring | Design for Test (DFT) and more|
 
 <details>
 <summary>Software, ML, and application development</summary>
@@ -55,7 +57,7 @@ PyTorch, TensorFlow, Matplotlib, React, Flutter, Node.js, HTML/CSS, Android Stud
 <img src="assets/signs/projects.svg" width="100%" alt="Projects" />
 
 ### FPGA Ultrasound Beamformer
-**In progress** · Verilog, MATLAB, Vivado 2024.1
+**In progress** · Verilog, MATLAB (MUST), Vivado 2024.1
 
 A delay-and-sum beamformer for plane-wave ultrasound imaging, using a published architecture as a reference. The planned workflow starts with simulated RF data in MUST and a MATLAB reference, followed by a fixed-point RTL pipeline and numerical verification. I'm exploring delay reuse, on-chip sample storage, and pipelined summation, starting with a small configuration before scaling.
 
