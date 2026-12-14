@@ -56,35 +56,26 @@ PyTorch, TensorFlow, Matplotlib, React, Flutter, Node.js, HTML/CSS, Android Stud
 
 <img src="assets/signs/projects.svg" width="100%" alt="Projects" />
 
-### FPGA Ultrasound Beamformer
-**In progress** · Verilog, MATLAB (MUST), Vivado 2024.1
+### [Power Efficient POSIT Multiplier](https://github.com/Y4shu/posit-mac)
+SystemVerilog, Python, Vivado
 
-A delay-and-sum beamformer for plane-wave ultrasound imaging, using a published architecture as a reference. The planned workflow starts with simulated RF data in MUST and a MATLAB reference, followed by a fixed-point RTL pipeline and numerical verification. I'm exploring delay reuse, on-chip sample storage, and pipelined summation, starting with a small configuration before scaling.
-
-### [Power Efficient POSIT Multiplier v1](https://github.com/Y4shu/posit-mac)
-Python, Verilog, Vivado
-
-A parameterized posit multiplication project with a Python model supporting 8-, 16-, and 32-bit formats, including encoding, decoding, and normalization. The hardware work focuses on scalable implementation and power optimization.
+Posit arithmetic hardware with a Posit<16,2> multiplier, a 256-bit quire accumulator, and an exact Python reference model. Currently developing a pipelined revision and comparing conventional and segmented multiplication architectures.
 
 ### CORDIC Trigonometric Processor
 Verilog, Python, Vivado
 
 A 32-bit fixed-point cosine processor using 30 iterations of shift-add arithmetic. Verified the RTL against a Python reference model and evaluated numerical accuracy and convergence.
 
-### [StrongARM Latch](https://github.com/Y4shu/StrongARM_Latch)
-HSPICE, LTspice
+<img src="assets/signs/also-built.svg" width="100%" alt="Also built" />
 
-Recreated a published StrongARM latch topology and compared it with a conventional reference under matched nominal 65 nm simulation conditions. Studied delay, power, input kickback, and output overshoot.
-
-### [Worst-Case Robust Beamforming](https://github.com/Y4shu/Beamforming_WC)
-Python, NumPy, CVXPY, Matplotlib
-
-A numerical study of beamforming under steering-direction mismatch. Compared sample-matrix inversion, diagonal loading, and an SOCP-based worst-case formulation, with sweeps over snapshot count and uncertainty bounds.
-
-### [HemoCycle](https://github.com/Y4shu/HemoCycle)
-Flutter, Machine Learning
-
-A Flutter application exploring non-invasive anemia screening using machine learning.
+| Project | What I worked on |
+| --- | --- |
+| **FPGA Ultrasound Beamformer** · In progress | A delay-and-sum beamformer for plane-wave ultrasound imaging. Planning a MATLAB/MUST reference and a fixed-point Vivado pipeline, exploring delay reuse, sample storage, and pipelined summation. |
+| **[StrongARM Latch](https://github.com/Y4shu/StrongARM_Latch)** | Recreated a published latch topology and compared delay, power, kickback, and overshoot against a conventional reference using HSPICE and LTspice. |
+| **[Worst-Case Robust Beamforming](https://github.com/Y4shu/Beamforming_WC)** | Compared SMI, diagonal loading, and SOCP-based robust beamforming under steering-direction mismatch using Python and CVXPY. |
+| **[Scarcity Signals](https://github.com/Y4shu/Scarcity_signals)** | Built a simulation comparing AI accelerator procurement policies under uncertain demand, GPU shortages, and data and power constraints. |
+| **[Followclear](https://github.com/Y4shu/Followclear)** | A browser-based tool for comparing Instagram follower exports, with local processing, search, CSV export, and a manual review queue. |
+| **[HemoCycle](https://github.com/Y4shu/HemoCycle-2)** | A Flutter and machine-learning hackathon prototype exploring anemia screening through lower-eyelid images. |
 
 <img src="assets/signs/activity.svg" width="100%" alt="Activity" />
 
