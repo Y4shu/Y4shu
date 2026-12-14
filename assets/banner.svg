@@ -6,9 +6,9 @@
  <linearGradient id="skin" x2=".3" y2="1"><stop stop-color="#263a45"/><stop offset="1" stop-color="#0b151f"/></linearGradient>
  <linearGradient id="eye" x2="0" y2="1"><stop stop-color="#d8f0a2"/><stop offset="1" stop-color="#77b860"/></linearGradient>
  <style>
- .float{animation:float 6s ease-in-out infinite}.eye{transform-box:fill-box;transform-origin:center;animation:blink 8s infinite}.star{animation:twinkle 5s ease-in-out infinite}
- @keyframes float{50%{transform:translateY(-5px)}}@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}@keyframes twinkle{50%{opacity:.3}}
- @media(prefers-reduced-motion:reduce){.float,.eye,.star{animation:none}}
+ .float{animation:float 6s ease-in-out infinite}.eye{transform-box:fill-box;transform-origin:center;animation:blink 3s infinite}.tail{transform-box:view-box;transform-origin:944px 331px;animation:wag 1.2s ease-in-out infinite}.star{animation:twinkle 5s ease-in-out infinite}
+ @keyframes float{50%{transform:translateY(-5px)}}@keyframes blink{0%,42%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}@keyframes wag{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}@keyframes twinkle{50%{opacity:.3}}
+ @media(prefers-reduced-motion:reduce){.float,.eye,.tail,.star{animation:none}}
  </style>
 </defs>
 <rect width="1200" height="390" rx="18" fill="url(#sky)"/>
@@ -24,7 +24,7 @@
 <path d="M0 350 72 334 127 345 197 315 256 351 332 333 411 355 520 332 613 351 682 319 765 347 831 335 927 353 1001 325 1080 349 1142 321 1200 342V390H0Z" fill="#0c1d27"/>
 <path d="M30 367H552M580 367H665M28 375H243M410 375H630" stroke="#639184" stroke-opacity=".15"/>
 <g font-family="Georgia, 'Times New Roman', serif">
- <text x="57" y="104" fill="#a9c591" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">RTL · GPU SYSTEMS · HARDWARE ACCELERATION</text>
+ <text x="57" y="104" fill="#a9c591" font-family="Arial,sans-serif" font-size="12" letter-spacing="2.5">RTL DESIGN · FPGA IMPLEMENTATION · GPU SYSTEMS · DFT</text>
  <text x="52" y="184" fill="#f0eee1" font-size="66">Yashasvi Jain</text>
  <path d="M57 209H110M123 209H283" stroke="#8aab82" stroke-width="1.2"/>
  <path d="m115 205 4 4-4 4-4-4Z" fill="#a9c591"/>
@@ -37,9 +37,11 @@
  <path d="M952 278Q1037 175 1155 183Q1117 211 1110 250Q1076 226 1057 253Q1035 240 1008 278Q980 264 963 302Z" fill="#101d29" stroke="#344e57" stroke-width="2"/>
  <path d="M829 282 704 202M952 278 1132 192" stroke="#2c424e" fill="none"/>
  <ellipse cx="892" cy="301" rx="83" ry="59" fill="url(#skin)"/>
+ <g class="tail">
  <path d="M944 331Q1025 369 1067 325" stroke="#0b1620" stroke-width="21" fill="none" stroke-linecap="round"/>
  <path d="M1040 343 1054 311 1063 332 1080 324 1067 351Z" fill="#a84e46" stroke="#d88766" stroke-width="1.5"/>
  <path d="m1052 328 7 6-5 7" fill="none" stroke="#e2c29e" stroke-width="1.2"/>
+ </g>
  <!-- Ears and side fins -->
  <path d="M817 175Q784 117 812 99Q836 112 852 151M939 152Q957 108 981 104Q1001 126 970 177" fill="url(#skin)" stroke="#3b525a" stroke-width="2"/>
  <path d="m809 207-35-18 15 33-24 7 31 17M976 204l37-18-14 33 25 10-34 19" fill="#182934" stroke="#344b55" stroke-width="2"/>
