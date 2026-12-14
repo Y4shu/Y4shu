@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Yashasvi Jain</title><desc id="desc">Toothless, green eyes and a red tail fin, beside a moonlit landscape inspired by Berk.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0a1220"/><stop offset="1" stop-color="#203f48"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#9dbbae" stop-opacity=".16"/><stop offset="1" stop-color="#9dbbae" stop-opacity="0"/></radialGradient>
+ <linearGradient id="skin" x2=".3" y2="1"><stop stop-color="#263a45"/><stop offset="1" stop-color="#0b151f"/></linearGradient>
+ <linearGradient id="eye" x2="0" y2="1"><stop stop-color="#d8f0a2"/><stop offset="1" stop-color="#77b860"/></linearGradient>
+ <style>
+ .float{animation:float 6s ease-in-out infinite}.eye{transform-box:fill-box;transform-origin:center;animation:blink 8s infinite}.star{animation:twinkle 5s ease-in-out infinite}
+ @keyframes float{50%{transform:translateY(-5px)}}@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}@keyframes twinkle{50%{opacity:.3}}
+ @media(prefers-reduced-motion:reduce){.float,.eye,.star{animation:none}}
+ </style>
+</defs>
+<rect width="1200" height="390" rx="18" fill="url(#sky)"/>
+<circle cx="880" cy="140" r="215" fill="url(#halo)"/>
+<circle cx="918" cy="102" r="43" fill="#c3d5c4" opacity=".8"/>
+<circle cx="933" cy="92" r="40" fill="#142632"/>
+<g fill="#c6dbca" opacity=".7">
+ <circle class="star" cx="66" cy="52" r="1.3"/><circle cx="321" cy="36" r="1"/><circle cx="564" cy="72" r="1.5"/>
+ <circle cx="703" cy="39" r="1"/><circle class="star" cx="1057" cy="43" r="1.5"/><circle cx="1152" cy="131" r="1"/>
+ <circle cx="760" cy="120" r="1"/><circle cx="1110" cy="217" r="1"/><circle cx="488" cy="126" r="1"/>
+</g>
+<path d="M0 318 65 293 101 309 148 239 159 188 175 245 211 304 267 275 314 313 375 302 427 320 496 282 542 319 601 270 650 295 680 202 693 255 715 220 732 301 810 285 860 322 937 296 1000 266 1055 300 1095 215 1111 247 1135 294 1200 277V390H0Z" fill="#132a33"/>
+<path d="M0 350 72 334 127 345 197 315 256 351 332 333 411 355 520 332 613 351 682 319 765 347 831 335 927 353 1001 325 1080 349 1142 321 1200 342V390H0Z" fill="#0c1d27"/>
+<path d="M30 367H552M580 367H665M28 375H243M410 375H630" stroke="#639184" stroke-opacity=".15"/>
+<g font-family="Georgia, 'Times New Roman', serif">
+ <text x="57" y="104" fill="#a9c591" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">RTL · GPU SYSTEMS · HARDWARE ACCELERATION</text>
+ <text x="52" y="184" fill="#f0eee1" font-size="66">Yashasvi Jain</text>
+ <path d="M57 209H110M123 209H283" stroke="#8aab82" stroke-width="1.2"/>
+ <path d="m115 205 4 4-4 4-4-4Z" fill="#a9c591"/>
+ <text x="57" y="249" fill="#b7c8c7" font-size="21">Electrical &amp; Electronics Engineering</text>
+ <text x="57" y="279" fill="#9db4b7" font-family="Arial,sans-serif" font-size="14" letter-spacing="1.4">ABV-IIITM GWALIOR</text>
+</g>
+<g class="float">
+ <!-- Wings and body -->
+ <path d="M829 282Q771 191 680 187Q708 222 703 250Q731 233 754 250Q771 252 780 275Q800 263 817 298Z" fill="#101d29" stroke="#344e57" stroke-width="2"/>
+ <path d="M952 278Q1037 175 1155 183Q1117 211 1110 250Q1076 226 1057 253Q1035 240 1008 278Q980 264 963 302Z" fill="#101d29" stroke="#344e57" stroke-width="2"/>
+ <path d="M829 282 704 202M952 278 1132 192" stroke="#2c424e" fill="none"/>
+ <ellipse cx="892" cy="301" rx="83" ry="59" fill="url(#skin)"/>
+ <path d="M944 331Q1025 369 1067 325" stroke="#0b1620" stroke-width="21" fill="none" stroke-linecap="round"/>
+ <path d="M1040 343 1054 311 1063 332 1080 324 1067 351Z" fill="#a84e46" stroke="#d88766" stroke-width="1.5"/>
+ <path d="m1052 328 7 6-5 7" fill="none" stroke="#e2c29e" stroke-width="1.2"/>
+ <!-- Ears and side fins -->
+ <path d="M817 175Q784 117 812 99Q836 112 852 151M939 152Q957 108 981 104Q1001 126 970 177" fill="url(#skin)" stroke="#3b525a" stroke-width="2"/>
+ <path d="m809 207-35-18 15 33-24 7 31 17M976 204l37-18-14 33 25 10-34 19" fill="#182934" stroke="#344b55" stroke-width="2"/>
+ <!-- Face -->
+ <path d="M796 196Q808 148 858 145Q895 133 934 149Q979 154 990 196L984 244Q958 284 895 287Q828 286 800 247Z" fill="url(#skin)" stroke="#3b525a" stroke-width="2"/>
+ <path d="M838 172Q889 152 945 170" fill="none" stroke="#4b6265" stroke-width="2" opacity=".6"/>
+ <g class="eye"><path d="M813 205Q840 188 869 216Q848 239 819 222Z" fill="url(#eye)"/><ellipse cx="846" cy="214" rx="6" ry="18" fill="#101d1b"/><circle cx="850" cy="206" r="3" fill="#f3f6d9"/></g>
+ <g class="eye"><path d="M922 216Q950 188 978 203L972 221Q945 239 922 216Z" fill="url(#eye)"/><ellipse cx="947" cy="213" rx="6" ry="18" fill="#101d1b"/><circle cx="952" cy="204" r="3" fill="#f3f6d9"/></g>
+ <path d="M879 237q5-5 8 0M902 237q5-5 8 0" fill="none" stroke="#071019" stroke-width="3" stroke-linecap="round"/>
+ <path d="M851 256Q893 274 938 253" fill="none" stroke="#071019" stroke-width="3" stroke-linecap="round"/>
+ <g fill="#40555c" opacity=".55"><ellipse cx="876" cy="174" rx="4" ry="2"/><ellipse cx="887" cy="169" rx="4" ry="2"/><ellipse cx="900" cy="170" rx="4" ry="2"/><ellipse cx="911" cy="174" rx="4" ry="2"/></g>
+ <path d="M844 333q18-10 31 0M910 333q17-10 31 0" stroke="#3c535b" stroke-width="3" fill="none"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="389" rx="18" stroke="#425a5d" stroke-opacity=".5" fill="none"/>
+</svg>

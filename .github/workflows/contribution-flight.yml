@@ -1,0 +1,39 @@
+name: Update contribution flight
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+  push:
+    paths:
+      - 'scripts/contribution_flight.py'
+      - '.github/workflows/contribution-flight.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-flight
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate calendar
+        run: python3 scripts/contribution_flight.py --username Y4shu
+      - name: Commit updated artwork
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/contribution-flight.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m 'Update contribution flight'
+          git push
