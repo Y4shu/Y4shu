@@ -85,4 +85,4 @@ A 32-bit fixed-point cosine processor using 30 iterations of shift-add arithmeti
   </a>
 </p>
 
-<p align="center"><sub>A little Berk on my corner of GitHub. 🐉</sub></p>
+<p align="center"><sub>A little Berk on my corner of GitHub. 🐉 (I couldn't get only the left tailfin to be red)</sub></p>
