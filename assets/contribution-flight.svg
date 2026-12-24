@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
 <title id="title">A year in flight</title>
-<desc id="desc">Y4shu: 216 contributions from 2025-12-21 through 2026-12-23. Each square is one day. Toothless flies above the calendar.</desc>
+<desc id="desc">Y4shu: 216 contributions from 2025-12-21 through 2026-12-24. Each square is one day. Toothless flies above the calendar.</desc>
 <style>
 .fly{animation:flight 22s linear infinite;offset-path:path('M 68 80 C 260 29 410 113 535 73 S 790 35 930 76');offset-rotate:0deg}
 @keyframes flight{from{offset-distance:0%}to{offset-distance:100%}}
@@ -399,10 +399,11 @@
 <rect x="910" y="132" width="12" height="10" rx="2" fill="#1d333c"><title>2026-12-21: 0 contributions</title></rect>
 <rect x="910" y="145" width="12" height="10" rx="2" fill="#385b49"><title>2026-12-22: 2 contributions</title></rect>
 <rect x="910" y="158" width="12" height="10" rx="2" fill="#1d333c"><title>2026-12-23: 0 contributions</title></rect>
+<rect x="910" y="171" width="12" height="10" rx="2" fill="#1d333c"><title>2026-12-24: 0 contributions</title></rect>
 <text x="37" y="140" fill="#93aaa9" font-family="Arial,sans-serif" font-size="10">Mon</text>
 <text x="37" y="166" fill="#93aaa9" font-family="Arial,sans-serif" font-size="10">Wed</text>
 <text x="37" y="192" fill="#93aaa9" font-family="Arial,sans-serif" font-size="10">Fri</text>
-<text x="34" y="246" fill="#93aaa9" font-family="Arial,sans-serif" font-size="11">Public profile calendar · 21 Dec 2025 to 23 Dec 2026</text>
+<text x="34" y="246" fill="#93aaa9" font-family="Arial,sans-serif" font-size="11">Public profile calendar · 21 Dec 2025 to 24 Dec 2026</text>
 <text x="821" y="246" fill="#93aaa9" font-family="Arial,sans-serif" font-size="10">Less</text>
 <rect x="850" y="237" width="11" height="10" rx="2" fill="#1d333c"/>
 <rect x="865" y="237" width="11" height="10" rx="2" fill="#385b49"/>
